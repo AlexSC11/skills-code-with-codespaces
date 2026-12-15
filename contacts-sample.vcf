@@ -1,0 +1,54 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:sample-ada-0001
+N:Example;Ada;;Dr.;
+FN:Dr. Ada Example
+ORG:Example Labs;Research
+TITLE:Lead Engineer
+EMAIL;TYPE=WORK,PREF:ada@example.com
+EMAIL;TYPE=HOME:ada.home@example.org
+TEL;TYPE=CELL:+1 202-555-0101
+TEL;TYPE=WORK:+1 202-555-0102
+ADR;TYPE=WORK:;;1 Sample Street;Springfield;IL;62701;USA
+URL:https://example.com/ada
+BDAY:1985-12-10
+NOTE:Has a photo\, which must survive a sync back.\nSecond line of the note
+ .
+PHOTO;ENCODING=b;TYPE=PNG:iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAAQ
+ klEQVR4nO3OMQ0AIBAAsfeFO0Qz44JjaFIBnbXPVyYfCAkJCdUDISEhoXogJCQkVA+EhISE6oG
+ QkJBQPRASEnrsAj7XS+IEBK4uAAAAAElFTkSuQmCC
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+UID:sample-jose-0002
+N:Muestra;José;;;
+FN:José Muestra
+ORG:Café Ejemplo
+TITLE:Owner
+EMAIL;TYPE=WORK:jose@example.com
+TEL;TYPE=CELL:+1 202-555-0103
+ADR;TYPE=HOME:;;Calle Ejemplo 5;Madrid;;28001;Spain
+X-SAMPLE-CUSTOM:Baserow doesn't show this line
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+UID:sample-mei-0003
+N:示例;美;;;
+FN:示例美
+EMAIL:mei@example.com
+TEL:+1 202-555-0104
+BDAY:1992-03-04
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Noid;Sam;;;
+FN:Sam Noid
+EMAIL:sam@example.com
+NOTE:This contact has no UID. Baserow adds one when you sync back.
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+UID:sample-min-0005
+N:;;;;
+FN:Only A Name
+END:VCARD
